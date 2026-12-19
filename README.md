@@ -15,7 +15,7 @@
 ### From a GitHub release (.deb)
 
 Download the `.deb` for your architecture from the
-[Releases page](https://github.com/cypherbits/thumbnail-purge-daemon/releases),
+[Releases page](https://github.com/going-darker/thumbnail-purge-daemon/releases),
 then install it with `apt` so dependencies are resolved:
 
 ```sh

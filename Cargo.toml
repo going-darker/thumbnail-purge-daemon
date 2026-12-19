@@ -5,8 +5,8 @@ edition = "2021"
 rust-version = "1.91"
 license = "MIT"
 description = "Daemon that removes GNOME thumbnails when the original file is deleted"
-homepage = "https://github.com/cypherbits/thumbnail-purge-daemon"
-repository = "https://github.com/cypherbits/thumbnail-purge-daemon"
+homepage = "https://github.com/going-darker/thumbnail-purge-daemon"
+repository = "https://github.com/going-darker/thumbnail-purge-daemon"
 
 [dependencies]
 dirs = "7.0"

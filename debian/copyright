@@ -1,6 +1,6 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: thumbnail-purge-daemon
-Source: https://github.com/cypherbits/thumbnail-purge-daemon
+Source: https://github.com/going-darker/thumbnail-purge-daemon
 
 Files: *
 Copyright: 2025-2026 cypherbits
