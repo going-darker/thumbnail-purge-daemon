@@ -1,3 +1,13 @@
+## v0.11.0 - 2026-12-19
+
+### Fixes
+- fix(deps): bump env_logger
+
+### Otros
+- ci: add Dependabot for Cargo dependencies [skip ci]
+- docs: point project URLs to going-darker [skip ci]
+
+
 ## v0.10.0 - 2026-12-03
 
 ### Fixes
